@@ -1,2 +1,2 @@
-# pos_simulator
+# pos-simulator
 Restaurant POS Simulator
