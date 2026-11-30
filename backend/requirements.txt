@@ -1,0 +1,10 @@
+# Web framework and the server that runs it
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+
+# Reads settings from .env with type checking
+pydantic-settings==2.16.3
+
+# Testing (pytest runs the tests; httpx powers FastAPI's TestClient)
+pytest==9.2.0
+httpx==0.29.0
