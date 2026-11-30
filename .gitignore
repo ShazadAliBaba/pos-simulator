@@ -1,0 +1,36 @@
+# ---------- Secrets ----------
+# Real settings and passwords live in .env and never get committed.
+# .env.example is the safe template, so it is allowed back in.
+.env
+.env.*
+!.env.example
+
+# ---------- Python (backend/) ----------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------- Node / Vite (frontend/) ----------
+node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+
+# ---------- Editors and OS ----------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+Thumbs.db
+.DS_Store
+
+# ---------- Claude Code personal settings ----------
+.claude/settings.local.json
