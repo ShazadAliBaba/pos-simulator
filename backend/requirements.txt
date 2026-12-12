@@ -5,6 +5,14 @@ uvicorn[standard]==0.55.0
 # Reads settings from .env with type checking
 pydantic-settings==2.16.3
 
+# Database: ORM, migrations, and the Postgres driver (psycopg 3)
+sqlalchemy==2.0.58
+alembic==1.20.1
+psycopg[binary]==3.3.9
+
+# Hashes employee PINs (seed now, login in Phase 4)
+bcrypt==5.0.0
+
 # Testing (pytest runs the tests; httpx powers FastAPI's TestClient)
 pytest==9.2.0
 httpx==0.29.0

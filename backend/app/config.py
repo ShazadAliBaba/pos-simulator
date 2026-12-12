@@ -18,13 +18,17 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(
         env_file=REPO_ROOT / ".env",
         env_file_encoding="utf-8",
-        # .env also holds settings for later phases (DATABASE_URL, JWT_SECRET...).
+        # .env also holds settings for later phases (JWT_SECRET, TAX_RATE_BPS...).
         # Ignore keys this class doesn't declare yet instead of failing.
         extra="ignore",
     )
 
     app_name: str = "POS Simulator"
     app_env: Literal["development", "test", "production"] = "development"
+
+    # Required, no default: the app refuses to start without it.
+    # Format: postgresql+psycopg://user:password@host:port/dbname
+    database_url: str
 
 
 @lru_cache
